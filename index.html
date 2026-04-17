@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Louíse | Debutante</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Overlay de entrada -->
+    <div class="reveal-overlay"></div>
+
+    <div class="container">
+        <header class="main-header">
+            <p class="pre-title">SAVE THE DATE</p>
+            <h1 class="name">Louíse</h1>
+            <p class="subtitle"> CELEBRAÇÃO DE DEBUTANTE</p>
+        </header>
+<section>
+       <!-- ESPAÇO PARA AS 3 FOTOS -->
+    <div class="photo-gallery full-width">
+        <div class="photo-box"> <img src="WhatsApp Image 2026-04-17 at 17.35.56 (1).jpeg" alt="Foto 1"> </div>
+        <div class="photo-box"> <img src="WhatsApp Image 2026-04-17 at 17.35.56 (2).jpeg" alt="Foto 2"> </div>
+        <div class="photo-box"> <img src="WhatsApp Image 2026-04-17 at 17.35.56.jpeg" alt="Foto 3"> </div>
+    </div>
+</section>
+        <div class="ornament"></div>
+
+        <section class="info-grid">
+            <div class="info-item">
+                <h3>DATA</h3>
+                <p>15 de Junho de 2026</p>
+            </div>
+            <div class="info-item">
+                <h3>HORÁRIO</h3>
+                <p>Às 19 horas</p>
+            </div>
+            <div class="info-item full-width">
+                <h3>LOCAL</h3>
+                <p>Minha Resindência</p>
+                <p class="address">Rua Monsenhor José Edson Monteiro, 11 - Santana do Matos</p>
+            </div>
+            <div class="info-item full-width">
+                <h3>TRAJE</h3>
+                <p>O que lhe fizer se sentir bem</p>
+            </div>
+        </section>
+
+        <section class="rsvp-area">
+            <div class="rsvp-box">
+                <h2>R.S.V.P.</h2>
+                <p>Sua presença é essencial. Por favor, confirme até 08/06.</p>
+               
+                
+                <form id="formLouise">
+    <input type="text" id="nomeLouise" placeholder="Nome completo dos convidados" required>
+    <select id="qtdLouise" required>
+        <option value="" disabled selected>Quantas pessoas?</option>
+        <option value="1">Apenas eu</option>
+        <option value="2">Duas pessoas</option>
+        <option value="3">Três pessoas</option>
+    </select>
+    <button type="submit" id="btnEnviar">CONFIRMAR NO WHATSAPP</button>
+</form>
+
+                <div id="feedback" class="hidden"></div>
+            </div>
+        </section>
+
+        <footer>
+            <p>COM AMOR, FAMÍLIA DE LOUÍSE</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
